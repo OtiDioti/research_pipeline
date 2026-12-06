@@ -918,14 +918,18 @@ class ControllerTest(unittest.IsolatedAsyncioTestCase):
 
     async def test_a_resting_primary_is_woken_by_news_in_a_fresh_session(self):
         async with running(self.root, launch_options(idle_limit=0.005)) as harness:
-            await harness.call("primary", "run_job", command="sleep 1", timeout_seconds=30)
+            # The job outlasts the steps below (over a second on a slow machine), so the primary rests first.
+            await harness.call("primary", "run_job", command="sleep 3", timeout_seconds=30)
             await harness.emit("primary", "turn_ended", text="Waiting for the job.")
             await asyncio.sleep(0.5)
             harness.handoff("primary")
             await harness.emit("primary", "turn_ended", text="")
             self.assertEqual(harness.state.agents["primary"].status, "resting")
             self.assertNotIn("primary", harness.controller.sessions)
-            await asyncio.sleep(1)
+            for _ in range(300):  # until the job's end wakes it
+                if harness.state.agents["primary"].status == "running":
+                    break
+                await asyncio.sleep(0.02)
             self.assertEqual(harness.state.agents["primary"].status, "running")
             self.assertIn("A job ended", harness.session("primary").launch.message)
 
