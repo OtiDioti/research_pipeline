@@ -10,8 +10,8 @@ resolution-markers = [
 
 [[package]]
 name = "agent-toolkit"
-version = "0.25.0"
-source = { git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.0#06330ee406d058160d3a0e9854684804d965f6ed" }
+version = "0.25.1"
+source = { git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.1#33b7b1cffcf80a901b604bf021d76c63d47a3a8f" }
 dependencies = [
     { name = "mcp" },
 ]
@@ -628,7 +628,7 @@ wheels = [
 
 [[package]]
 name = "research-pipeline"
-version = "0.37.0"
+version = "0.37.1"
 source = { editable = "." }
 dependencies = [
     { name = "agent-toolkit", extra = ["console", "web"] },
@@ -641,7 +641,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "agent-toolkit", extras = ["console", "web"], git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.0" }]
+requires-dist = [{ name = "agent-toolkit", extras = ["console", "web"], git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.1" }]
 
 [package.metadata.requires-dev]
 dev = [
