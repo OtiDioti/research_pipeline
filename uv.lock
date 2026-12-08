@@ -11,7 +11,7 @@ resolution-markers = [
 [[package]]
 name = "agent-toolkit"
 version = "0.25.1"
-source = { git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.1#33b7b1cffcf80a901b604bf021d76c63d47a3a8f" }
+source = { git = "ssh://git@github.com/OtiDioti/agent_toolkit.git?tag=v0.25.1#369c037d89690ca69d353f0eb511a35d2786a501" }
 dependencies = [
     { name = "mcp" },
 ]
