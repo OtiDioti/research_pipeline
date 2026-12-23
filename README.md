@@ -28,7 +28,7 @@ flowchart LR
 
 --- 
 
-![The web app during a run: the phases in the sidebar, the agent graph with the primary's card and action ring, and its activity](docs/images/sample.png)
+![The web app on a finished phase: the phases in the sidebar, the graph of the primary, the Reviewer, the Librarian and 51 subagents, and all agents' activity](docs/images/sample.png)
 
 Agents run on agent CLIs (Codex and Claude Code today), each in a persistent
 session inside its own `bwrap` confinement. A deterministic controller makes every
