@@ -11,7 +11,7 @@
 - [test_tools.py](test_tools.py) — Each role's tools, through the toolkit's MCP tool server over real stdio.
 - [test_cli_view.py](test_cli_view.py) — Command line (`run` with and without a project, a second `run`) and terminal app.
 - [test_web.py](test_web.py) — The human's single-agent actions and live settings, and the web app's view.
-- [test_standards.py](test_standards.py) — The repository follows the shared development standard (agent_toolkit.standards).
+- [test_standards.py](test_standards.py) — Every folder's FOLDER_CONTENT.md lists what is in it (agent_toolkit.standards).
 - [live_smoke.py](live_smoke.py) — Live smoke run through the real CLIs (manual; uses model quota).
 - [test_setup.py](test_setup.py) — The web setup before the first start: readiness, material placed by hand, the objectives' versions, the setup assistant on fake sessions, quota and failures.
 - [test_talks.py](test_talks.py) — Talks after a phase's end: talk-only sessions, talk notes, staying talk-only until its objectives change, quota.
